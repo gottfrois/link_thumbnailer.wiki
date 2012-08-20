@@ -1,0 +1,1 @@
+Welcome to the link_thumbnailer wiki!
