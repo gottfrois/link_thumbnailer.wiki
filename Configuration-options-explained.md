@@ -79,13 +79,19 @@ Default are:
 
 This is a new option introduced with the `v2` of LinkThumbnailer allowing you to set description minimum length threshold to be taken as a candidate.
 
+Default is `25` characters.
+
 ### positive_regex
 
-This is a new option introduced with the `v2` of LinkThumbnailer allowing you to customize the word used to score class's html node and id's html node when using the `HtmlAttribute` grader.
+This is a new option introduced with the `v2` of LinkThumbnailer allowing you to customize the word used to score class's html node and id's html node when using the `HtmlAttribute` grader. Those are positive keywords.
+
+Default is `/article|body|content|entry|hentry|main|page|pagination|post|text|blog|story/i`.
 
 ### negative_regex
 
-This is a new option introduced with the `v2` of LinkThumbnailer allowing you to customize the word used to score class's html node and id's html node when using the `HtmlAttribute` grader.
+This is a new option introduced with the `v2` of LinkThumbnailer allowing you to customize the word used to score class's html node and id's html node when using the `HtmlAttribute` grader. Those are negative keywords.
+
+Default is `/combx|comment|com-|contact|foot|footer|footnote|masthead|media|meta|outbrain|promo|related|scroll|shoutbox|sidebar|sponsor|shopping|tags|tool|widget|modal/i`.
 
 ### image_limit
 
