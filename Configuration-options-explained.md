@@ -96,3 +96,5 @@ Default is `/combx|comment|com-|contact|foot|footer|footnote|masthead|media|meta
 ### image_limit
 
 This is a new option introduced with the `v2` of LinkThumbnailer allowing you to set maximum number of images to fetch for a given website. Since fetching image informations has a cost (performing a http request for each images) you should consider setting a limit here.
+
+Default is `5` images.
