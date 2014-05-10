@@ -27,4 +27,4 @@ There are a couple things to notice here:
 - Graders have access to global and runtime configurations using a private method called `config`
 - Graders have access to the scored description using a private method called `text`
 
-When instantiating a new grader, it should receive a `Nokogiri` element representing a DOM element (node). The `LinkThumbnailer::Graders::Base` class from which all graders should inherit give you access to the description `string` with the `text` private method. You can also access the `Nokogiri` node using the private `node` method.
+When instantiating a new grader, it should receive a `LinkThumbnailer::Models::Description` instance. The `LinkThumbnailer::Graders::Base` class from which all graders should inherit give you access to the description `string` with the `text` private method. You can also access the `Nokogiri` node using the private `node` method.
