@@ -24,6 +24,7 @@ There are a couple things to notice here:
 - Graders **must** inherit from `LinkThumbnailer::Graders::Base`
 - Graders **must** respond to one public method called `call` that takes one argument which is the current score (the current sum from all previous graders)
 - Graders **must** return an `Integer` or a `Float`, positive or negative
+- Graders' `call` method **must** receive one argument which is the current computed score for given description
 - Graders have access to global and runtime configurations using a private method called `config`
 - Graders have access to the scored description using a private method called `text`
 
