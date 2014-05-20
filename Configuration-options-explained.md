@@ -73,7 +73,7 @@ Default are:
 - `Length` grader will score description length
 - `HtmlAttribute` grader will score class's html node
 - `HtmlAttribute` grader will score id's html node
-- `Position` grader will score descriptions based on the order they appeared on the page. The first one is more likely to be a reliable description.
+- `Position` grader will score descriptions based on the order they appeared on the page. The first one are more likely to be reliable descriptions.
 - `LinkDensity` grader will score description link density
 
 ### description_min_length
