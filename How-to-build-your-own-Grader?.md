@@ -4,7 +4,7 @@ Graders are plain old ruby class that returns a positive or negative `Integer` g
 
 Here is an example of a basic grader:
 
-```
+```ruby
 module LinkThumbnailer
   module Graders
     class Foo < ::LinkThumbnailer::Graders::Base
