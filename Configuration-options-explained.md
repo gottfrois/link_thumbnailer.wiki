@@ -54,7 +54,7 @@ Currently there are only the following attributes available:
 - `description`
 - `images`
 
-See [here]() for more informations about each attributes.
+See [here]() for more informations about each attributes and what they do.
 
 Default is `[:title, :images, :description]`.
 
