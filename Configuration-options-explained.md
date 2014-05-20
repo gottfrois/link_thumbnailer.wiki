@@ -32,7 +32,7 @@ This is a list of backlisted URL pattern (using regex) to skip when LinkThumbnai
 
 Default are well known urls:
 
-```
+```ruby
 ^http://ad\.doubleclick\.net/
 ^http://b\.scorecardresearch\.com/
 ^http://pixel\.quantserve\.com/
