@@ -48,8 +48,6 @@ LinkThumbnailer will do its best to find all given attributes in the provided we
 1. [OpenGraph](http://ogp.me/) protocol scraper
 2. Homemade custom scraper
 
-See [here]() for more informations about `scrapers` and how to build your own.
-
 Currently there are only the following attributes available:
 
 - `title`
