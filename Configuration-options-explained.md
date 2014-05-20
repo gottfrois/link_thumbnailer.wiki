@@ -66,7 +66,7 @@ This is a new option introduced with the `v2` of LinkThumbnailer allowing you to
 
 When fetching all possible description candidates for a given website, LinkThumbnailer score each one of them according to each `grader` return value. Each `grader` will return a score (number, positive or negative) that will be added to the global score attached to the description being evaluated. LinkThumbnailer does the above for all possible description candidates in order to return the best description that describes the website.
 
-See [here]() for more informations about `graders` and how to build your own.
+See [here](https://github.com/gottfrois/link_thumbnailer/wiki/How-to-build-your-own-Grader%3F) for more informations about `graders` and how to build your own.
 
 Default are:
 
