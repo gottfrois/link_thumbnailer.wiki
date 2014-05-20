@@ -35,3 +35,5 @@ In order for LinkThumbnailer to find a description, it will look at (in order):
 
 1. the `og:description` opengraph attribute
 2. the `p,td` css selectors and will sort them using [graders](https://github.com/gottfrois/link_thumbnailer/wiki/How-to-build-your-own-Grader%3F)
+
+LinkThumbnailer will support more attributes in the futur.
