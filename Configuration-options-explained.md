@@ -97,3 +97,9 @@ Default is `/combx|comment|com-|contact|foot|footer|footnote|masthead|media|meta
 This is a new option introduced with the `v2` of LinkThumbnailer allowing you to set maximum number of images to fetch for a given website. Since fetching image informations has a cost (performing a http request for each images) you should consider setting a limit here.
 
 Default is `5` images.
+
+### image_stats
+
+This is a new option introduced with the `v2` of LinkThumbnailer allowing to disable the image size and type parsing. In order for LinkThumbnailer to retrieve image's size and type, it performs a HTTP request using the image's url. This can have performance impact when parsing many images.
+
+Set the value to `false` to improve performance by deactivating image stats retrieval.
