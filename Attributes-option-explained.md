@@ -1,7 +1,7 @@
 Here we will talk about the `attributes` option. By default LinkThumbnailer set this option to the following value:
 
 ```ruby
-config.attributes = [:title, :images, :description]
+config.attributes = [:title, :images, :description, :images, :favicon]
 ```
 
 Each element of the above array is used to tell LinkThumbnailer what to look for on a given website. Here we want LinkThumbnailer to find:
