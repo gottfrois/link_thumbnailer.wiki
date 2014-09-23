@@ -96,6 +96,8 @@ Default is `/combx|comment|com-|contact|foot|footer|footnote|masthead|media|meta
 
 This is a new option introduced with the `v2` of LinkThumbnailer allowing you to set maximum number of images to fetch for a given website. Since fetching image informations has a cost (performing a http request for each images) you should consider setting a limit here.
 
+Please note that when setting an `image_limit`, the gem can't guarantee to return the "best" image describing the page. If you requested only 5 images and the 6th was the "best" image, it will not be returned. Only fetched images are compared to each other.
+
 Default is `5` images.
 
 ### image_stats
