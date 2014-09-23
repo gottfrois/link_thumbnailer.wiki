@@ -53,10 +53,10 @@ Currently there are only the following attributes available:
 - `title`
 - `description`
 - `images`
+- `videos`
+- `favicon`
 
 See [here](https://github.com/gottfrois/link_thumbnailer/wiki/Attributes-option-explained) for more informations about each attributes and what they do.
-
-Default is `[:title, :images, :description]`.
 
 ### graders
 
