@@ -1,4 +1,4 @@
-Welcome to the link_thumbnailer `v2.x.x` wiki!
+Welcome to the link_thumbnailer wiki!
 
 ## Configuration
 
