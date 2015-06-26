@@ -62,7 +62,7 @@ See [here](https://github.com/gottfrois/link_thumbnailer/wiki/Attributes-option-
 
 This is a new option introduced with the `v2` of LinkThumbnailer allowing you to customize how LinkThumbnailer selects the best description for a given website.
 
-When fetching all possible description candidates for a given website, LinkThumbnailer score each one of them according to each `grader` return value. Each `grader` will return a score (number, positive or negative) that will be added to the global score attached to the description being evaluated. LinkThumbnailer does the above for all possible description candidates in order to return the best description that describes the website.
+When fetching all possible description candidates for a given website, LinkThumbnailer computes the likely hood for each descriptions to be the best one using all graders against each descriptions.
 
 See [here](https://github.com/gottfrois/link_thumbnailer/wiki/How-to-build-your-own-Grader%3F) for more informations about `graders` and how to build your own.
 
