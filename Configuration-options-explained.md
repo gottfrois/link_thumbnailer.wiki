@@ -105,3 +105,7 @@ Default is `5` images.
 This is a new option introduced with the `v2` of LinkThumbnailer allowing to disable the image size and type parsing. In order for LinkThumbnailer to retrieve image's size and type, it performs a HTTP request using the image's url. This can have performance impact when parsing many images.
 
 Set the value to `false` to improve performance by deactivating image stats retrieval.
+
+### raise_on_invalid_format
+
+Whether you want LinkThumbnailer to raise an exception or not when the `Content-Type` of the HTTP request is not supported by the gem. Since LinkThumbnailer was built to work on HTML pages, passing an URL pointing to a PDF file for example, might return unexpected results.
