@@ -32,3 +32,5 @@ There are a couple things to notice here:
 - Graders have access to the description being rated using a private method called `text`
 
 When instantiating a new grader, it should receive a `LinkThumbnailer::Models::Description` instance. The `LinkThumbnailer::Graders::Base` class from which all graders should inherit give you access to the description `string` with the `text` private method. You can also access the `Nokogiri` node using the private `node` method.
+
+Note: Since each graders can specify a probability weight, you don't have to worry about it here. It will be automatically applied to the computation of the final score.
