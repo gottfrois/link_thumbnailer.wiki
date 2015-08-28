@@ -74,6 +74,8 @@ Default are:
 - `Position` grader will score descriptions based on the order they appeared on the page. The first one are more likely to be reliable descriptions.
 - `LinkDensity` grader will score description link density
 
+Every graders can specify a probability weight, 1 By default. For example, the position grader has a builtin weight of 3 since we consider the position of the text to be 3 times more important than the length of the text for example.
+
 ### description_min_length
 
 This is a new option introduced with the `v2` of LinkThumbnailer allowing you to set description minimum length threshold to be taken as a candidate.
